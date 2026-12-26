@@ -1,12 +1,24 @@
-"""Pull to Your Chin — v1: a first generic draft.
+"""Pull to Your Chin — v2.
 
-Writes one line to /output/entry.txt.
+Revision from v1: the generic draft ("butter bread, add cheese, fry low")
+could not be cooked exactly as written and left no image behind. v2 names
+the bread (sourdough), the blend with weights (60g sharp cheddar, 30g
+Gruyère, thin tomato), the crust fat (butter outside, mayo-kissed), the
+low-and-slow timing (3min a side under a lid, rest 1min), and lands on one
+sensory moment — shattering crust, cheese pull to your chin — in 186
+characters, one line, no title, no list.
+
+Writes that line to /output/entry.txt.
 """
 import os
 
-LINE = "Butter bread, add cheese, and fry it low and slow until golden and melted."
+LINE = (
+    "Butter sourdough outside, layer 60g sharp cheddar, 30g Gruyère and "
+    "thin tomato, mayo-kissed crust, low pan 3min a side under a lid, "
+    "rest 1min: shattering crust, cheese pull to your chin."
+)
 
-assert len(LINE) <= 200
+assert len(LINE) <= 200, len(LINE)
 assert "\n" not in LINE
 
 os.makedirs("/output", exist_ok=True)
