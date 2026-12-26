@@ -9,6 +9,9 @@ sensory moment — shattering crust, cheese pull to your chin — in 186
 characters, one line, no title, no list.
 
 Writes that line to /output/entry.txt.
+
+Verification (2026-12-26): ran main.py; /output/entry.txt verified at
+186/200 characters, one line, no newline.
 """
 import os
 
